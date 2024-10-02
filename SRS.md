@@ -1,1 +1,135 @@
+# Software Requirements Specification for:
+## Student Management System
+Prepared by:
+
+ Amit Chandra Das – (2014242642)
+
+ Md. Rakibul Islam – (2131604642)
+
+ Sohan Mondal – (2132443642)
+
+ Al Nahian Niloy – (2031445642)
+
+***
+
+
+
+### North South University
+### 30, September 2024
+
+
+***
+#  Chapter - 1
+## 1. Introduction
+
+The project is titled **"Student Management System"** and includes three key roles: 1) Head of Department (HOD), 2) Student, and 3) Staff. The HOD can add staff, students, courses, subjects, and sessions, as well as view student attendance, approve or reject new student applications, and read feedback provided by students. Staff members are responsible for recording attendance, viewing and updating it, adding student results, and providing feedback. Students can view their attendance, check results, and submit feedback through the system.
+
+## 1.1 Purpose
+
+The **Student Management System** aims to provide a comprehensive and efficient digital solution for educational institutions, streamlining student information management, administrative tasks, and communication between various stakeholders. The software simplifies the processes of student enrollment, course registration, attendance tracking, grading, and communication, ensuring a user-friendly interface for administrators and students alike.
+
+## 1.2 Intended Audience
+
+This system is designed for the following user roles:
+
+* 	**Head of Department (HOD)**
+
+* 	**Student**
+
+* 	**Staff**
+
+### Head of Department (HOD): 
+
+* The HOD has access to a dashboard that displays an overall summary of their work. 
+
+       =>The HOD can see the total number of students, staff, courses, and subjects.
+       
+       =>They can add staff, students, courses, subjects, and sessions.
+
+       =>The HOD can review attendance records, accept or reject new student 
+         applications, and read student feedback.
+
+### Student: 
+
+* Students can: 
+   
+       =>View their attendance records 
+           
+       =>Check their results 
+     
+       =>Submit Feedback 
+
+### Staff: 
+
+ * Staff members can: 
+ 
+         =>Record and view attendance 
+
+          =>Add student results 
+
+           =>Apply for leave 
+
+            =>Submit feedback to the HO
+
+## 1.3 Intended Use 
+
+The **Student Management System** is built to serve three main user groups: HOD, students, and staff members, each with functionalities specific to their role within the institution. 
+
+### Head of Department (HOD): 
+
+*  **Access to Department Data:** The HOD can view department statistics, including 
+     enrollment, course offerings, faculty assignments, and student performance trends. 
+
+* **Course Management:** The HOD can manage course offerings, update curriculums, and 
+     assign teachers to courses. 
+
+* **Monitoring Performance:** The HOD can track students' grades, attendance, and 
+    progress to identify trends or areas for improvement. 
+
+* **Communication:** The system enables the HOD to communicate directly with staff and 
+    students through announcements and messages. 
+
+### Students: 
+* **Personal Information Access:** Students can log in to view their class schedules, 
+    assignments, grades, and attendance records. 
+
+* **Course Enrollment:** Students can register for courses and manage their academic 
+    schedules. 
+
+* **Assignment Submission:** Students can submit assignments digitally and track 
+    deadlines. 
+
+* **View Grades:** The system provides students with access to their grades for 
+    individual assignments and overall courses. 
+
+* **Communication:** Students can communicate with teachers and peers through the 
+    platform, ask questions, and participate in discussions.
+
+### Staff Members: 
+* **Attendance Tracking:** Staff members can take and record student attendance for 
+    their classes. 
+
+* **Grading and Assessment:** Teachers can input grades, evaluate assignments, and 
+    maintain records of student performance. 
+
+* **Communication:** Staff can communicate with students, other staff, and the HOD 
+    through the system. 
+
+* **Class Management:** Staff can manage class schedules, room assignments, and 
+    curriculum materials. 
+
+* **Reporting:** The system allows staff to generate reports on attendance, grades, and 
+    student progress to facilitate decision-making. 
+
+The **Student Management System** serves as a centralized platform that empowers the HOD, students, and staff by providing tools for managing courses, tracking performance, 
+communicating effectively, and streamlining administrative tasks. 
+
+## 1.4 Product Scope
+
+**1. User Authentication and Authorization:**
+
+    * Secure authentication and role-based access control to ensure users access only 
+     the features relevant to their roles.
+
+**2. Dashboard and Overview: **
 
