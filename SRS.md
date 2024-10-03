@@ -386,25 +386,27 @@ mobile devices. It will utilize a database management system to store and retrie
 
 ## 3.1 Functional Requirements
 
+## HOD STORIES
+
 1. **Administrator Login** As an administrator, I want to log in using my email and 
     password so that only authorized personnel can access my account and manage 
     administrative tasks securely.
 
-**Acceptance Criteria:** 
+   **Acceptance Criteria:** 
 
-   =>The system prompts the administrator to enter a valid email and password. 
+     =>The system prompts the administrator to enter a valid email and password. 
 
-   =>If the credentials are correct, the administrator is granted access to the dashboard.
+     =>If the credentials are correct, the administrator is granted access to the dashboard.
 
-   =>If incorrect credentials are entered, the system displays an error message and 
-   notifies the administrator without granting access. 
+     =>If incorrect credentials are entered, the system displays an error message and 
+     notifies the administrator without granting access. 
 
-   =>The credentials must be authenticated securely with the database.
+     =>The credentials must be authenticated securely with the database.
 
 2. **Administrator Password Change** As an administrator, I want the ability to change my 
     password at any time to maintain account security and prevent unauthorized access. 
 
-**Acceptance Criteria:**
+   **Acceptance Criteria:**
 
    =>Administrators can update their password from the profile section. 
 
@@ -417,74 +419,74 @@ mobile devices. It will utilize a database management system to store and retrie
 3. **Update Student Attendance** As an administrator, I want to manage student attendance 
     records to ensure all students have accurate and up-to-date information. 
 
-**Acceptance Criteria:**
+  **Acceptance Criteria:**
   
-  =>The system displays a list of students with their current attendance records.
+    =>The system displays a list of students with their current attendance records.
 
-  =>Administrators can manually update, correct, or modify attendance for specific 
+    =>Administrators can manually update, correct, or modify attendance for specific 
     students. 
  
-  =>Changes must be securely saved and reflected in the student’s profile.
+    =>Changes must be securely saved and reflected in the student’s profile.
   
 
 4. **Enroll New Students** As an administrator, I want to enroll new students in courses so 
     that they can participate in their academic programs. 
 
-**Acceptance Criteria:**
+   **Acceptance Criteria:**
 
-    =>The system displays a list of available courses.
+     =>The system displays a list of available courses.
 
-    =>Administrators can search for students and enroll them in selected courses.
+     =>Administrators can search for students and enroll them in selected courses.
 
-    =>Enrollment records must be updated in real-time, and confirmation is sent to the 
+     =>Enrollment records must be updated in real-time, and confirmation is sent to the 
     student. 
 
 5. **Manage Staff** As an administrator, I want to manage staff information, including 
     adding, removing, or updating staff details to ensure smooth campus operations. 
 
-**Acceptance Criteria:**
+  **Acceptance Criteria:**
 
-   =>Administrators can view a list of current staff members. 
+     =>Administrators can view a list of current staff members. 
 
-   =>The system allows the addition of new staff, updating details, or removing staff.
+     =>The system allows the addition of new staff, updating details, or removing staff.
 
-   =>Any changes must be reflected immediately in the staff database
+     =>Any changes must be reflected immediately in the staff database
 
 6. **Leave of Absence Applications** As an administrator, I want to manage leave 
     applications submitted by students and staff so I can approve or deny requests 
     appropriately. 
 
-**Acceptance Criteria:** 
+   **Acceptance Criteria:** 
 
-    =>The system provides access to a list of all pending leave applications. 
+      =>The system provides access to a list of all pending leave applications. 
 
-    =>Administrators can view each request’s details, including the reason and 
-     duration. 
-
-    =>Based on the information provided, requests can be approved or denied, with the 
-     decision communicated to the applicant.
+      =>Administrators can view each request’s details, including the reason and 
+       duration. 
+ 
+      =>Based on the information provided, requests can be approved or denied, with the 
+       decision communicated to the applicant.
 
 7. **Student Payment Management** As an administrator, I want to manage student payment 
    records to ensure payment statuses are accurate and students are informed of any 
    outstanding balances. 
 
-**Acceptance Criteria:** 
+  **Acceptance Criteria:** 
 
-   =>The system displays a detailed record of each student’s payments, including 
-   history and balances. 
+     =>The system displays a detailed record of each student’s payments, including 
+     history and balances. 
 
-   =>Administrators can update payment statuses, record new payments, and correct 
-   discrepancies. 
+     =>Administrators can update payment statuses, record new payments, and correct 
+      discrepancies. 
 
    =>Changes must be reflected in real-time in the student’s financial profile, and 
-   students should be notified of any updates. 
+    students should be notified of any updates. 
 
 
 ## USER STORIES
 
 1. **User Login** As a user, I want to log in using my personal account and password so I can securely access my academic and financial information. 
 
-**Acceptance Criteria:**
+  **Acceptance Criteria:**
 
      =>The system prompts the user to enter a valid email and password.
 
@@ -495,7 +497,7 @@ mobile devices. It will utilize a database management system to store and retrie
 2. **User Password Change** As a user, I want to change my password whenever necessary to 
 maintain the security of my account.
  
-**Acceptance Criteria:** 
+  **Acceptance Criteria:** 
 
    =>Users can update their password in their profile settings. 
 
@@ -506,7 +508,7 @@ maintain the security of my account.
 
 3. **Course Enrollment** As a user, I want to enroll in courses for the upcoming semester to stay on track with my academic plan.
  
-**Acceptance Criteria:** 
+  **Acceptance Criteria:** 
 
     =>Users can view available courses for the semester. 
 
@@ -517,7 +519,7 @@ maintain the security of my account.
 4. **Check Payment Dues** As a user, I want to view my outstanding dues to stay informed 
 about my financial obligations and plan payments. 
 
-**Acceptance Criteria:** 
+  **Acceptance Criteria:** 
 
     =>The system provides a detailed breakdown of dues and payment history. 
 
@@ -526,7 +528,7 @@ about my financial obligations and plan payments.
 
 5. **Check Attendance** As a user, I want to check my attendance record to track absences and avoid penalties. 
 
-**Acceptance Criteria:** 
+  **Acceptance Criteria:** 
 
    =>Users can view their attendance record for each course. 
 
@@ -536,7 +538,7 @@ about my financial obligations and plan payments.
 
 1. **Staff Login** As a staff member, I want to log in using my personal account and password to securely access my work-related information. 
 
-**Acceptance Criteria:** 
+  **Acceptance Criteria:** 
 
     =>Staff members must enter their email and password.
 
@@ -547,7 +549,7 @@ about my financial obligations and plan payments.
 2. **Apply for Leave** As a staff member, I want to apply for a leave of absence when 
 necessary to manage work-life balance.
  
-**Acceptance Criteria:** 
+  **Acceptance Criteria:** 
 
     =>Staff can submit leave applications, specifying reasons and duration. 
 
@@ -557,7 +559,7 @@ necessary to manage work-life balance.
 3. **Take Student Attendance** As a staff member, I want to update student attendance 
 records when the administrator is unavailable to keep class records accurate. 
 
-**Acceptance Criteria:** 
+  **Acceptance Criteria:** 
 
      =>Staff can access class attendance records and make updates. 
 
