@@ -12,7 +12,7 @@
 
 * Review of the meeting objectives
 
-**Discussion on Project Ideas**
+## **Discussion on Project Ideas**
 
  * Brainstorm potential project ideas
 
