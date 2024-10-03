@@ -12,7 +12,7 @@
 
 * Review of the meeting objectives
 
-**Discussion on Project Ideas **
+**Discussion on Project Ideas**
 
  * Brainstorm potential project ideas
 
@@ -33,7 +33,7 @@
 
  * Overview of tools for project management and collaboration
  
-  ** Slack:**  Discuss setting up and using Slack for communication
+  **Slack:**  Discuss setting up and using Slack for communication
 
   **Trello:** Review how to manage tasks and project progress on Trello
 
