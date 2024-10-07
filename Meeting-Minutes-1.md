@@ -18,5 +18,5 @@
 |-----------------|-----------------|-----------------|
 | Research Coding Standards | ACD, SM | 07-10-2024 |
 | Trello | MRI, ANN | 07-10-2024|
-| Github | ACD, MRI | 07-10-24 |
+| Github | ACD, MRI | 07-10-2024 |
 
