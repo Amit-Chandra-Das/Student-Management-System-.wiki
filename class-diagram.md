@@ -1,0 +1,1 @@
+[class diagram](https://github.com/Amit-Chandra-Das/Student-Management-System-/issues/1)
