@@ -1,5 +1,7 @@
 # Naming Conventions:
-> Variable Name:
+
+***
+Variable Name:
 Variable names should be in lowercase. For multiple-word variables, use “lower_case_with_underscores”..
 Example:
 Bd_football
@@ -12,7 +14,9 @@ Constants are usually defined on a module level and written in all capital lette
 Examples
 PHONE
 MAX_COURSE
-> Method Name:
+
+***
+Method Name:
 Method name should in lower case. For multiple word variable the should in “lower_case_with_underscores”.
 Example:
 def course_function():
@@ -24,7 +28,9 @@ Class names should normally use the Pascal Casing convention.
 Example:
 class MyClass:
 ….x = 5
-> Exception Names:
+
+***
+ Exception Names:
 Because exceptions should be classes, the class naming convention applies here. However, you should use the suffix “Error” on your exception names (if the exception actually is an error).
 Indentation:
 Use 4 spaces per indentation level.
