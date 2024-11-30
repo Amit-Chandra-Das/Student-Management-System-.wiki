@@ -1,4 +1,4 @@
-# UI Design for the project
+# UI DESIGN
 ![327 1](https://github.com/user-attachments/assets/f099065b-99d0-46cb-807d-910e22ac3192)
 ![327 2](https://github.com/user-attachments/assets/7269dbaa-8728-4fd3-85d4-25edd3442f8e)
 ![327 3](https://github.com/user-attachments/assets/a57767bc-56c0-42e0-a2bc-8a5c43838a4d)
